@@ -1,6 +1,6 @@
-# Double Gear Studio · Website
+# DoubleGear Studio · Website
 
-Static website for Double Gear Studio and its first game, **BOT WAR**. Plain HTML/CSS/JS, no build step, bilingual (English default, Vietnamese toggle).
+Static website for DoubleGear Studio and its first game, **BOT WAR**. Plain HTML/CSS/JS, no build step, bilingual (English default, Vietnamese toggle).
 
 ## Structure
 - `index.html`: the whole one-page site (Studio, BOT WAR, Characters, Bosses, Arenas, Lab, Contact). Every visible string is a pair of `<span lang="en">` / `<span lang="vi">`.
